@@ -86,22 +86,24 @@ Open your terminal in the project folder and run:
 
 ```bash
 pnpm install
-````
+```
 
 This downloads all the necessary bits and pieces the project relies on.
 
 ### Run the App:
 
-* First, build the app:
+* **Development mode:**
 ```bash
- pnpm run build
- ```
-* Then, start it:
-```bash
-pnpm run start
- ```
+pnpm dev
+```
 
-Open [http://localhost:3000](https://www.google.com/search?q=http://localhost:3000) in your browser.
+* **Production build:**
+```bash
+pnpm run build
+pnpm run start
+```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ### Main Technologies Used:
 
