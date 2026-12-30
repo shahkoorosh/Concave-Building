@@ -1,0 +1,28 @@
+name: Bug Report
+description: Report a bug or layout issue in Conceptual Concave Building.
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug or unexpected canvas behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Include shape types, settings, and actions performed.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: |
+        - OS:
+        - Browser:
+        - Node.js / pnpm version:
+    validations:
+      required: true
